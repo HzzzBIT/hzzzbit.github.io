@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<!-- Homepage of HeZhao-->
+<html>
+
+<head>
+
+    <title>He Zhao Homepage</title>
+    <link href="favicon.ico" rel="icon" type="image/x-icon" />
+
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+
+    <script src="./css/jquery-3.3.1.slim.min.js"></script>
+    <script src="./css/nav.js"></script>
+    
+    <link href="./css/grids-responsive-min.css" rel="stylesheet">
+    <link href="./css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="./css/text_styles.css" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+    <svg style="display:none;" aria-hidden="true">
+        <symbol id="icon-light" viewBox="0 0 1024 1024">
+            <path
+                d="M288.047 647.206c-15.163-31.887-24.018-69.291-24.018-108.764 0-142.642 115.634-258.276 258.276-258.276S780.581 395.8 780.581 538.442 664.947 796.718 522.305 796.718c-66.924 0-127.904-25.454-173.785-67.21l0.208 0.187z"
+                fill="#FFE255" p-id="1228"></path>
+            <path
+                d="M521.861 819.769l-1.099 0.002c-72.694 0-138.929-27.657-188.756-73.022l0.225 0.202c-4.382-4.275-7.1-10.239-7.1-16.837 0-12.986 10.528-23.514 23.514-23.514a23.417 23.417 0 0 1 15.1 5.489l-0.036-0.03c41.564 38.093 97.188 61.436 158.265 61.436 129.55 0 234.572-105.021 234.572-234.572S651.525 304.351 521.974 304.351c-129.55 0-234.572 105.021-234.572 234.572 0 35.27 7.784 68.722 21.728 98.732l-0.604-1.447c2.311 3.576 3.684 7.946 3.684 12.637 0 12.986-10.528 23.514-23.514 23.514-10.734 0-19.789-7.193-22.606-17.022l-0.041-0.166c-16.58-34.797-26.263-75.622-26.263-118.708 0-155.419 125.992-281.41 281.41-281.41s281.41 125.992 281.41 281.41c0 155.386-125.938 281.357-281.311 281.41h-0.005z"
+                fill="#555555" p-id="1229"></path>
+            <path
+                d="M685.89 561.493c-12.986 0-23.514-10.528-23.514-23.514v-0.13c0-15.474-2.498-30.364-7.112-44.289l0.285 0.994c-0.736-2.18-1.161-4.691-1.161-7.301 0-12.999 10.538-23.537 23.537-23.537 10.389 0 19.206 6.731 22.328 16.07l0.048 0.166c5.772 17.267 9.102 37.148 9.102 57.807v0.032-0.001l0.001 0.19c0 12.986-10.528 23.514-23.514 23.514h-0.001zM637.914 445.25l-0.199 0.001a23.25 23.25 0 0 1-16.489-6.828c-25.302-25.532-60.379-41.339-99.148-41.339h-0.23 0.012c-12.986 0-23.514-10.528-23.514-23.514s10.528-23.514 23.514-23.514l0.615-0.001c51.647 0 98.383 21.025 132.115 54.983l0.01 0.01a23.44 23.44 0 0 1 6.948 16.688c0 12.986-10.528 23.514-23.514 23.514h-0.128 0.007z"
+                fill="#FFFFFF" p-id="1230"></path>
+            <path
+                d="M653.653 904.344H390.257c-10.88-2.469-18.879-12.058-18.879-23.514s8-21.045 18.718-23.483l0.161-0.031h263.396c10.88 2.469 18.879 12.058 18.879 23.514s-8 21.045-18.718 23.483l-0.161 0.031zM620.658 988.729H423.064c-10.88-2.469-18.879-12.058-18.879-23.514s8-21.045 18.718-23.483l0.161-0.031h197.594c10.88 2.469 18.879 12.058 18.879 23.514s-8 21.045-18.718 23.483l-0.161 0.031zM151.704 551.064H42.477c-12.986 0-23.514-10.528-23.514-23.514s10.528-23.514 23.514-23.514h109.227c12.986 0 23.514 10.528 23.514 23.514s-10.528 23.514-23.514 23.514zM261.499 297.339l-0.199 0.001a23.25 23.25 0 0 1-16.489-6.828l-75.852-75.852a23.404 23.404 0 0 1-5.853-15.524c0-12.986 10.528-23.514 23.514-23.514a23.428 23.428 0 0 1 15.55 5.875l-0.026-0.022 75.852 75.852a23.44 23.44 0 0 1 6.948 16.688c0 12.986-10.528 23.514-23.514 23.514h-0.128 0.007zM518.827 196.267c-12.986 0-23.514-10.528-23.514-23.514V64.095c0-12.986 10.528-23.514 23.514-23.514s23.514 10.528 23.514 23.514v108.658c0 12.986-10.528 23.514-23.514 23.514zM772.361 307.01h-0.121c-12.986 0-23.514-10.528-23.514-23.514a23.437 23.437 0 0 1 6.947-16.686l75.853-75.853a23.404 23.404 0 0 1 15.524-5.853c12.986 0 23.514 10.528 23.514 23.514a23.428 23.428 0 0 1-5.875 15.55l0.022-0.026-75.852 75.852c-4.198 4.29-10.03 6.965-16.488 7.016h-0.01zM981.523 564.907H872.296c-12.986 0-23.514-10.528-23.514-23.514s10.528-23.514 23.514-23.514h108.279c12.986 0 23.514 10.528 23.514 23.514s-10.528 23.514-23.514 23.514z"
+                fill="#555555" p-id="1231"></path>
+        </symbol>
+    </svg>
+
+    <div class="navigation">
+        <ul>
+            <li id="vacancy-nav"><span>Vacancies</span></li>
+            <li id="more-nav"><span>More</span></li>
+            <li id="teaching-nav"><span>Teaching</span></li>
+            <!-- <li id="talk-nav"><span>Talks</span><li> -->
+            <!-- <li id="award-nav"><span>Awards</span><li> -->
+            <!-- <li id="student-nav"><span>Students</span><li> -->
+            <li id="publication-nav"><span>Publications</span></li>
+            <li id="news-nav"><span>News</span></li>
+            <li id="home-nav"><span>Home</span></li>
+        </ul>
+    </div>
+
+ 
+
+
+    <div class="sidebar pure-u-1 pure-u-md-1-4">
+        <div class="header">
+
+            <h1 class="brand-title"><b style="font-weight: 950;">He</b> Zhao</h1>
+            <!-- <h2 class="brand-tagline">Royal Society Short Industry Fellow</h2> -->
+            <!-- <h2 class="brand-tagline">Fellow of the HEA</h2> -->
+            <h2 class="brand-tagline">Tenure-Track Fellow/Lecturer</h2>
+            <h2 class="brand-tagline">Department of <span class="link-page">Eye</span> and Vision Science</h2>
+            <h2 class="brand-tagline">Institute of Life Course and Medical Sciences</h2>
+            <h2 class="brand-tagline">University of Liverpool, UK</h2>
+
+            <div class="nav-list">
+                <ul>
+                    <li class="nav-item">
+                        <a href="https://scholar.google.com/citations?user=_2eypvcAAAAJ&hl=en">Google Scholar</a></li>
+                
+                    <!-- <li class="nav-item"><span class="nav-item-separator">//</span>
+                        <a href="">Group</a></li> -->
+                
+                    <li class="nav-item"><span class="nav-item-separator">//</span>
+                        <a href="https://www.linkedin.com/in/he-zhao-key">LinkedIn</a></li>
+                
+                    <li class="nav-item"><span class="nav-item-separator">//</span>
+                        <a href="mailto:he.zhao@liverpool.ac.uk">Email</a></li>
+                
+                    <!-- <li class="nav-item"><span class="nav-item-separator" style="color:#002147">//</span>
+                        <a href="misc.html" style="color:#002147">Misc</a></li> -->
+                
+                </ul>
+            </div>
+
+    
+
+        </div>
+    </div>
+    
+    
+
+
+    <div class="content pure-u-1 pure-u-md-3-4">
+        <div class="container">
+            <table name="basic_info" width="100%">
+                <tbody>
+                    <tr>
+                        
+                        <td width=60%>
+                            <div id="info">
+                                <h1 style="font-size:2.5rem"><b style="font-weight: 900;">He</b> ZHAO</h1> <br>
+                                <!-- <h1><br>He ZHAO</h1> <br> -->
+                                <p class="caption"><b>Lecturer </b><br>
+                                    Department of Eye and Vision Science <br>
+                                    <!-- (<em>co-affiliated with</em>) Institute of Engineering Medicine <br> -->
+                                    Institute of Life Course and Medical Sciences <br>
+                                    University of Liverpool
+                                </p>
+                                <p class="caption"> Office: Room 278, William Henry Duncan Building <br>
+                                    Email: <a href="mailto:he.zhao@liverpool.ac.uk" target="_blank">
+                                           <img src="./pics/email_edu.png" height="22px" style="margin-bottom:-2px"></a></p>
+                                </p>
+                                <p> <a href="https://scholar.google.com/citations?user=_2eypvcAAAAJ&hl=en" target="_blank">
+                                    <img src="./pics/google_scholar.png" height="30px" style="margin-bottom:-3px"></a>
+                                    <!-- <a href="https://github.com/" target="_blank">
+                                    <img src="./pics/github_s.jpg" height="30px" style="margin-bottom:-3px"></a> -->
+									<a href="https://orcid.org/0000-0002-8264-9297" target="_blank">
+                                    <img src="./pics/orcid.jpg" height="30px" style="margin-bottom:-3px"></a>
+                                    <!-- <a href="https://twitter.com/todayhezhao88" target="_blank">
+                                    <img src="./pics/twitter.png" height="30px" style="margin-bottom:-3px"></a> -->
+                                    <!-- <a href="https://www.researchgate.net/profile/" target="_blank">
+                                    <img src="./pics/rg.png" height="30px" style="margin-bottom:-3px"></a> -->
+                                    <a href="https://www.linkedin.com/in/he-zhao-key/" target="_blank">
+                                    <img src="./pics/LinkedIn_s.png" height="30px" style="margin-bottom:-3px"></a>            
+                                </p>
+
+                            </div><br>
+                        </td>
+                        <td width=30%>
+                            <div id="photo" style="margin-bottom:20%;margin-left:15%;margin-right:5%;float:right;">
+                                <img id="portrait" src="./pics/HZ.jpg" height="200px" >
+                            </div>
+                        </td>
+                        <!-- <td width="10%"></td> -->
+                        
+                    </tr>
+                </tbody>
+            </table>
+
+            <div id="calling">
+
+                <svg class="icon" viewBox="0 0 1024 1024" width="20" height="20"><use href="#icon-light"></use></svg>
+                <font color="red">PhD Opportunities:</font>
+                Two fully funded PhD projects are available for October 2027 entry.
+                Please see <a href="vacancy.html">Vacancies</a> for project details and application information.
+                <br>
+                <svg class="icon" viewBox="0 0 1024 1024" width="20" height="20"><use href="#icon-light"></use></svg>
+                <font color="red">Upcoming Workshop:</font>
+                Biomarker-Driven Medical Vision Intelligence (<a href="https://bmvc-bdmedvis.github.io/" target="_blank">BD-MedVis</a>) 
+                will be held on 26 November 2026, 09:00-12:30, at the Council Chamber, Lancaster Town Hall, UK,
+                in conjunction with BMVC 2026.
+                <br>
+                <svg class="icon", viewBox="0 0 1024 1024" windth="20" height="20"><use href="#icon-light"></use></svg>
+                <font color="red">Call for submission:</font> 
+                The second edition of special Issue "Medical Imaging Analysis: Current and Future Trends" for Bioengineering (IF: 3.8) is calling for submission. Welcome to submit a paper
+                <a href="https://www.mdpi.com/journal/bioengineering/special_issues/S2Y9D3S9Q7" target="_blank">[Link]</a>. 
+                The link for the first edition of this special issue is <a href="https://www.mdpi.com/journal/bioengineering/special_issues/N239SP7278" target="_blank">here.</a>
+
+
+
+
+
+                <br>
+                <br>
+            </div>
+    
+
+            <div class="bio">
+            <h2>Biography </h2>
+            <ul style="list-style: none">
+                I am a Tenure-Track Fellow/Lecturer at the <a href="https://www.liverpool.ac.uk/life-course-and-medical-sciences/about/eye-and-vision-sciences/" target="_blank">Department of Eye and Vision Science</a>, University of Liverpool,
+                where I lead a research team focusing on AI for medical imaging and healthcare.
+                <!-- I am also a Visiting Researcher at the University of Oxford.  -->
+                Before joining Liverpool, I was a Postdoctoral Researcher in the <a href="https://eng.ox.ac.uk/biomedical-image-analysis/noble-group/#", target="_blank">Biomedical Image Analysis (BioMedIA)</a> group at the University of Oxford,
+                advised by Prof. <a href="https://eng.ox.ac.uk/people/alison-noble/" target="_blank">Alison Noble</a>.
+                I obtained my PhD in Medical Imaging Analysis from Beijing Institute of Technology,
+                supervised by Prof. <a href="https://isc.bit.edu.cn/schools/iae/knowinprofessors10/b113101.htm" target="_blank">Huiqi Li</a>. 
+                I have been luckly to study at the <a href="https://www.a-star.edu.sg/bii" target="_blank">Bioinformatics Institute (BII)</a> of the Agency for Science, Technology and Research (A*STAR) in Singapore,
+                supervised by Prof. <a href="https://www.ece.ualberta.ca/~lcheng5/" target="_blank">Li Cheng</a>.
+                I was also lucky to work with Prof. <a href="https://sites.google.com/site/yefengzheng/" target="_blank">Yefeng Zheng</a>  as an intern at
+                Tencent <a href="https://jarvislab.tencent.com/index-en.html", target="_blank">YouTu/Javis</a> Lab. 
+                                
+            </ul>
+            </div>
+
+            <h2>Research Interest</h2>
+
+            
+            <ul>
+
+                <li>My research is at the interdisciplinary field of medical image analysis and artificial intelligence, 
+                    aiming to develop machine learning tools to address real-world clinical problems with trustworthy AI models.
+                    Previous works focus on data-efficient machine learning algorithm development,
+                    such as self-supervised learning, domain adaptation, generative models,
+                    with the medical applications of retinal images and fetal ultrasound videos.
+                </li>
+                <li>
+                    <b>Recent focus</b>: 
+                    <ul>
+                        <li>Multimodal AI for healthcare data</li>
+                        <li>Explainable and robust machine learning</li>
+                        <li>Generative AI for medical images</li>
+                        <li>Prognosis and treatment response</li>
+                        
+                    </ul>
+                </li>
+                <li><b>Key words</b>: 
+                    Medical image analysis, multimodal learning, feature representation learning,
+                    trustworthy decision making.
+                </li>
+
+
+            </ul>
+            
+            <div id="highlight">
+            <svg t="1574080109158" class="icon" viewBox="0 0 1024 1024" version="1.1"
+                        xmlns="http://www.w3.org/2000/svg" p-id="1227" width="20" height="20">
+                        <path
+                            d="M288.047 647.206c-15.163-31.887-24.018-69.291-24.018-108.764 0-142.642 115.634-258.276 258.276-258.276S780.581 395.8 780.581 538.442 664.947 796.718 522.305 796.718c-66.924 0-127.904-25.454-173.785-67.21l0.208 0.187z"
+                            fill="#FFE255" p-id="1228"></path>
+                        <path
+                            d="M521.861 819.769l-1.099 0.002c-72.694 0-138.929-27.657-188.756-73.022l0.225 0.202c-4.382-4.275-7.1-10.239-7.1-16.837 0-12.986 10.528-23.514 23.514-23.514a23.417 23.417 0 0 1 15.1 5.489l-0.036-0.03c41.564 38.093 97.188 61.436 158.265 61.436 129.55 0 234.572-105.021 234.572-234.572S651.525 304.351 521.974 304.351c-129.55 0-234.572 105.021-234.572 234.572 0 35.27 7.784 68.722 21.728 98.732l-0.604-1.447c2.311 3.576 3.684 7.946 3.684 12.637 0 12.986-10.528 23.514-23.514 23.514-10.734 0-19.789-7.193-22.606-17.022l-0.041-0.166c-16.58-34.797-26.263-75.622-26.263-118.708 0-155.419 125.992-281.41 281.41-281.41s281.41 125.992 281.41 281.41c0 155.386-125.938 281.357-281.311 281.41h-0.005z"
+                            fill="#555555" p-id="1229"></path>
+                        <path
+                            d="M685.89 561.493c-12.986 0-23.514-10.528-23.514-23.514v-0.13c0-15.474-2.498-30.364-7.112-44.289l0.285 0.994c-0.736-2.18-1.161-4.691-1.161-7.301 0-12.999 10.538-23.537 23.537-23.537 10.389 0 19.206 6.731 22.328 16.07l0.048 0.166c5.772 17.267 9.102 37.148 9.102 57.807v0.032-0.001l0.001 0.19c0 12.986-10.528 23.514-23.514 23.514h-0.001zM637.914 445.25l-0.199 0.001a23.25 23.25 0 0 1-16.489-6.828c-25.302-25.532-60.379-41.339-99.148-41.339h-0.23 0.012c-12.986 0-23.514-10.528-23.514-23.514s10.528-23.514 23.514-23.514l0.615-0.001c51.647 0 98.383 21.025 132.115 54.983l0.01 0.01a23.44 23.44 0 0 1 6.948 16.688c0 12.986-10.528 23.514-23.514 23.514h-0.128 0.007z"
+                            fill="#FFFFFF" p-id="1230"></path>
+                        <path
+                            d="M653.653 904.344H390.257c-10.88-2.469-18.879-12.058-18.879-23.514s8-21.045 18.718-23.483l0.161-0.031h263.396c10.88 2.469 18.879 12.058 18.879 23.514s-8 21.045-18.718 23.483l-0.161 0.031zM620.658 988.729H423.064c-10.88-2.469-18.879-12.058-18.879-23.514s8-21.045 18.718-23.483l0.161-0.031h197.594c10.88 2.469 18.879 12.058 18.879 23.514s-8 21.045-18.718 23.483l-0.161 0.031zM151.704 551.064H42.477c-12.986 0-23.514-10.528-23.514-23.514s10.528-23.514 23.514-23.514h109.227c12.986 0 23.514 10.528 23.514 23.514s-10.528 23.514-23.514 23.514zM261.499 297.339l-0.199 0.001a23.25 23.25 0 0 1-16.489-6.828l-75.852-75.852a23.404 23.404 0 0 1-5.853-15.524c0-12.986 10.528-23.514 23.514-23.514a23.428 23.428 0 0 1 15.55 5.875l-0.026-0.022 75.852 75.852a23.44 23.44 0 0 1 6.948 16.688c0 12.986-10.528 23.514-23.514 23.514h-0.128 0.007zM518.827 196.267c-12.986 0-23.514-10.528-23.514-23.514V64.095c0-12.986 10.528-23.514 23.514-23.514s23.514 10.528 23.514 23.514v108.658c0 12.986-10.528 23.514-23.514 23.514zM772.361 307.01h-0.121c-12.986 0-23.514-10.528-23.514-23.514a23.437 23.437 0 0 1 6.947-16.686l75.853-75.853a23.404 23.404 0 0 1 15.524-5.853c12.986 0 23.514 10.528 23.514 23.514a23.428 23.428 0 0 1-5.875 15.55l0.022-0.026-75.852 75.852c-4.198 4.29-10.03 6.965-16.488 7.016h-0.01zM981.523 564.907H872.296c-12.986 0-23.514-10.528-23.514-23.514s10.528-23.514 23.514-23.514h108.279c12.986 0 23.514 10.528 23.514 23.514s-10.528 23.514-23.514 23.514z"
+                            fill="#555555" p-id="1231"></path>
+            </svg> 
+                        <font color="red">Opening:</font> 
+                        I am always looking for self-motivated PhD students (as well as RAs, Visiting students). If you would like to work with me, please shoot me an email. 
+                        More detalis please find <a href="./vacancy.html">here.</a>
+                        <br>
+                        <!--&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->
+
+                        <!-- <p style="margin-top:-16px"><b>Research Ideas:</b> Retinal vessel generation, anomaly detection, model generalization. 
+                        <br> </p> -->
+            <br>
+            </div>
+
+
+
+
+            <h2 id="news">News</h2>
+            <ul style="height: auto; overflow: auto;">
+                <!-- <li>[07/2020] One paper is accepted to IEEE Transactions on Neural Networks and Learning Systems <a href="https://ieeexplore.ieee.org/document/9154600/" target="_blank">[online]</a>. -->
+                
+                <!-- <li>early augest st pauls early career award</li> -->
+                <li>[08/2026] BMVC Workshop <a href="https://bmvc-bdmedvis.github.io/" target="_blank">BD-MedVis</a> is calling for paper, <font color="red">deadline</font>  is  16 Sept 2026. </li> 
+                <li>[06/2026] Six papers are accepted by MICCAI 2026. </li>
+                <li>[01/2026] The second edition of Special issue on Bioengineering (IF:3.8) is calling for submission, <font color="red">deadline is </font> 29 September 2026. 
+                    <a href="https://www.mdpi.com/journal/bioengineering/special_issues/S2Y9D3S9Q7" target="_blank">[Link]</a>
+                <li>[07/2025] One paper has been invited for an oral presentation and another has been selected for a spotlight presentation at MICCAI 2025. </li>
+                <li>[01/2025] One Special issue on Bioengineering (IF:3.8) is calling for submission, <font color="red">deadline extended to</font> 31 January 2026. 
+                    <a href="https://www.mdpi.com/journal/bioengineering/special_issues/N239SP7278" target="_blank">[Link]</a>
+                </li>
+                <li>[12/2024] One paper is accepted by AAAI. </li>
+                <li>[06/2024] Three papers are accepted by MICCAI 2024. </li>
+                <li>[05/2024] Awarded Travel Fund from ILCaMS </li>
+                <li>[04/2024] Awarded ILCaMS Sandpit Research Funding as PI.</li>
+                <li>[02/2024] Awarded UK-rate full PhD studentship as PI. </li>
+                
+
+            </ul>
+
+
+            
+            <div name="publication" class="papers-container">
+
+                <!-- The template of publication -->
+                <!--                 
+                <div name="" class="publication media">
+                    <img src="" class="papericon">
+                    <div class="media-body ">
+                        <a class="paper-title" href="" target="_blank">
+                        <b> Paper Name </b></a>
+                        <br> <b>He Zhao</b>, Qingqing Zheng, Kai Ma, Huiqi Li, Yefeng Zheng.
+                        <br><i> IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2020. </i><br>
+                        [<a href="" target="_blank">PDF</a>]
+                        [<a href="" target="_blank">Code</a>]
+                        [<a href="" target="_blank">Poster</a>]
+                        [<a href="" target="_blank">Project</a>]
+                    </div>
+                </div>
+                -->
+                
+                <h2 id="publication">
+                    Publications
+                    <span id="paper-show">
+                        (<span id="show-selected">Show Selected</span> /
+                        <span id="show-by-date">Full List</span> / 
+                        <span id="book-chapters">Book Chapters</span>)
+                    </span>
+                </h2>                  
+
+
+                <!-- Select paper -->
+                <div class="paper-selected">
+                    <br>
+
+                    <div name="MICCAI26" class="publication media">
+                        <img src="./pics_paper/MICCAI26_ENIGMA.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-032-38172-9_32" target="_blank">
+                            <b> Interpretable Longitudinal Disease Forecasting with Graph-Based Multimodal Encoding and Population-Aware Language Generation </b></a>
+                            <br> Yuheng Fan, Hongyi Qin, Jianyang Xie, Zhengju Chen, Yimin Luo, Uazman Alam, Gregory Y. H. Lip, Li Cheng, Yalin Zheng, <b>He Zhao*</b>
+                            <br><i> Medical Image Computing and Computer Assisted Intervention (<b>MICCAI</b>), 2026. </i><br>
+                            [<a rel="nofollow" href="[MICCAI26] Interpretable Longitudinal Disease Forecasting with Graph-Based Multimodal Encoding and Population-Aware Language Generation.pdf" target="_blank">PDF</a>]
+                            [<a href="https://github.com/yhf42/ENIGMA" target="_blank">Code</a>]
+                        </div>
+                    </div>
+
+                    <div name="MICCAI25-2" class="publication media">
+                        <img src="./pics_paper/MICCAI25_tHPM.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-032-04927-8_59" target="_blank">
+                            <b> tHPM-LDM: Integrating Individual Historical Record with Population Memory in Latent Diffusion-based Glaucoma Forecasting </b></a>
+                            <br> Yuheng Fan, Jianyang Xie, Yimin Luo, Yanda Meng, Savita Madhusudhan, Gregory Lip, Li Cheng, Yalin Zheng, <b>He Zhao*</b>
+                            <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2025. </i><br>
+                            [<a rel="nofollow" href="./papers/2025after/[MICCAI25] tHPM-LDM_Integrating Individual Historical Record with Population Memory in Latent Diffusion-based Glaucoma Forecasting.pdf" target="_blank">PDF</a>]
+                            [<a href="https://github.com/yhf42/tHPM-LDM" target="_blank">Code</a>]
+                            [<a href="./projects/poster/MICCAI25-1410.pdf" target="_blank">Poster</a>]
+                            <!-- [<a href="" target="">Project</a>] -->
+                            (<font color="red">Spotlight</font>)
+                        </div>
+                    </div> 
+
+                    <div name="TIP24" class="publication media paperhi">
+                        <img src="./pics_paper/TIP24_heteroae.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/10486200" target="_blank">
+                            <b> Anomaly Detection for Medical Images Using Heterogeneous Auto-Encoder </b></a>
+                            <br> Shuai Lu, Weihang Zhang, <b>He Zhao*</b>, Hanruo Liu, Ningli Wang, Huiqi Li.
+                            <br><i> IEEE Transactions on Image Processing (<b>TIP</b>), 2024. </i><br>
+                            [<a rel="nofollow" href="./papers/2020after/[TIP24] Anomaly Detection for Medical Images Using Heterogeneous Auto-Encoder.pdf" target="_blank">PDF</a>]
+                            <!-- [<a href="" target="">Code</a>] -->
+                            <!-- [<a href="" target="">Project</a>] -->
+                        </div>
+                    </div>
+
+                    <div name="MedIA23" class="publication media paperhi">
+                        <img src="./pics_paper/MedIA23_memvqa.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1361841523002372" target="_blank">
+                            <b> Memory-based Unsupervised Video Clinical Quality Assessment with Multi-modality Data in Fetal Ultrasound </b></a>
+                            <br> <b>He Zhao*</b>, Qingqing Zheng, Clare Teng, Robail Yasrab, Lior Drukker, Aris Papageorghiou, Alison Noble.
+                            <br><i> Medical Image Analysis (<b>MedIA</b>), 2023. </i><br>
+                            [<a rel="nofollow" href="./papers/2020after/[MedIA23] Memory-based Unsupervised Video Clinical Quality Assessment with Multi-modality Data in Fetal Ultrasound.pdf" target="_blank">PDF</a>]
+                            <!-- [<a href="" target="">Code</a>] -->
+                            <!-- [<a href="" target="">Project</a>] -->
+                        </div>
+                    </div>
+
+                    <div name="MICCAI23" class="publication media paperhi">
+                        <img src="./pics_paper/MICCAI23_ood.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-43907-0_21" target="_blank">
+                            <b> Dual Conditioned Diffusion Models for Out-of-Distribution Detection: Application to Fetal Ultrasound Videos </b></a>
+                            <br> Divyanshu Mishra, <b>He Zhao</b>, Pramit Saha, Aris Papageorghiou, Alison Noble.
+                            <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2023. </i><br>
+                            [<a rel="nofollow" href="./papers/2020after/[MICCAI23] Dual Conditioned Diffusion Models for Out-of-Distribution Detection：Application to Fetal Ultrasound Videos.pdf" target="_blank">PDF</a>]
+                            <!-- [<a href="" target="">Code</a>] -->
+                            <!-- [<a href="" target="">Project</a>] -->
+                        </div>
+                    </div>
+
+                    <div name="MICCAI22" class="publication media paperhi">
+                        <img src="./pics_paper/MICCAI22_fetalvqa.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-16440-8_22" target="_blank">
+                            <b> Towards Unsupervised Ultrasound Video Clinical Quality Assessment with Multi-modality data </b></a>
+                            <br> <b>He Zhao*</b>, Qingqing Zheng, Clare Teng, Robail Yasrab, Lior Drukker, Aris Papageorghiou, Alison Noble.
+                            <br><i> Medical Image Computing and Computer-Assisted Intervention(<b>MICCAI</b>), 2022. </i><br>
+                            [<a rel="nofollow" href="./papers/2020after/[MICCAI22] Towards Unsupervised Ultrasound Video Clinical Quality Assessment with Multi-modality data.pdf" target="_blank">PDF</a>]
+                            [<a href="./projects/poster/MICCAI22-313.pdf" target="_blank">Poster</a>]
+                            <!-- [<a href="" target="">Code</a>] -->
+                            <!-- [<a href="" target="">Project</a>] -->
+                        </div>
+                    </div>
+
+                    <div name="TMI21" class="publication media paperhi">
+                        <img src="./pics_paper/TMI21_salad.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://ieeexplore.ieee.org/document/9469869" target="_blank">
+                            <b> Anomaly Detection for Medical Images Using Self-Supervised and Translation-Consistent Features </b></a>
+                            <br> <b>He Zhao</b>, Yuexiang Li, Nanjun He, Kai Ma, Leyuan Fang, Huiqi Li, Yefeng Zheng.
+                            <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2021. </i><br>
+                            [<a rel="nofollow" href="./papers/2020after/[TMI21] Anomaly Detection for Medical Images using Self-supervised and Translation-consistent Features.pdf" target="_blank">PDF</a>]
+                            <!-- [<a href="" target="">Code</a>] -->
+                            <!-- [<a href="" target="">Project</a>] -->
+                        </div>
+                    </div>
+
+                    <div name="TNNLS20" class="publication media paperhi">
+                        <img src="./pics_paper/TNNLS20_da.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://ieeexplore.ieee.org/document/9154600" target="_blank">
+                            <b> Deep Representation-Based Domain Adaptation for Nonstationary EEG Classification</b></a>
+                            <br> <b>He Zhao</b>, Qingqing Zheng, Kai Ma, Huiqi Li, Yefeng Zheng.
+                            <br><i> IEEE Transactions on Neural Networks and Learning Systems (<b>TNNLS</b>), 2020. </i><br>
+                            [<a rel="nofollow" href="./papers/2020before/[TNNLS20] Deep Representation-Based Domain Adaptation for Nonstationary EEG Classification.pdf">PDF</a>]
+                            <!-- [<a href="" target="">Code</a>] -->
+                            <!-- [<a href="" target="">Project</a>] -->
+                            
+                        </div>
+                    </div>
+
+                    <div name="MICCAI19" class="publication media paperhi">
+                        <img src="./pics_paper/MICCAI19_egan.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-030-32239-7_9" target="_blank">
+                            <b> Data-Driven Enhancement of Blurry Retinal Images via Generative Adversarial Networks</b></a>
+                            <br> <b>He Zhao</b>, Bingyu Yang, Lvchen Cao, Huiqi Li.
+                            <br><i> Medical Image Computing and Computer Assisted Intervention (<b>MICCAI</b>), 2019.</i><br>
+                            [<a rel="nofollow" href="./papers/2020before/[MICCAI19] Data-Driven Enhancement of Blurry Retinal Images via Generative Adversarial Networks.pdf" target="_blank">PDF</a>]
+                            [<a rel="nofollow" href="./projects/poster/MICCAI19.pdf" target="_blank">Poster</a>]
+                            <!-- [<a href="">Code</a>] -->
+                            <!-- [<a href="">Project</a>]    -->
+                        </div>
+                    </div>
+
+                    <div name="TMI19" class="publication media paperhi">
+                        <img src="./pics_paper/TMI19_rsgan.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://ieeexplore.ieee.org/document/8418758" target="_blank">
+                            <b> Supervised Segmentation of Un-AnnotatedRetinal Fundus Images by Synthesis</b></a>
+                            <br> <b>He Zhao</b>, Huiqi Li, Sebastian Maurer-Stroh, Yuhong Guo, Qiuju Deng, Li Cheng.
+                            <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2019.</i><br>
+                            [<a rel="nofollow" href="./papers/2020before/[TMI19] Supervised Segmentation of Un-AnnotatedRetinal Fundus Images by Synthesis.pdf" target="_blank">PDF</a>]
+                            <!-- [<a href="">Code</a>] -->
+                            [<a href="./projects/TMI19/index.html" target="_blank">Project</a>]
+                        </div>
+                    </div>
+
+                    <div name="MedIA18" class="publication media paperhi">
+                        <img src="./pics_paper/MedIA18_sgan.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1361841518304596" target="_blank">
+                            <b> Synthesizing Retinal and Neuronal Images with Generative Adversarial Nets</b></a>
+                            <br> <b>He Zhao</b>, Huiqi Li, Sebastian Maurer-Stroh, Li Cheng.
+                            <br><i> Medical Image Analysis (<b>MedIA</b>), 2018.</i><br>
+                            [<a rel="nofollow" href="./papers/2020before/[MedIA18] Synthesizing retinal and neuronal images with generative adversarial nets.pdf" target="_blank">PDF</a>]
+                            <!-- [<a href="">Code</a>] -->
+                            [<a href="./projects/MIA18/index.html" target="_blank">Project</a>]
+                        </div>
+                    </div>
+
+                    <div name="TMI17" class="publication media paperhi">
+                        <img src="./pics_paper/TMI17_gbrt.png" class="papericon">
+                        <div class="media-body ">
+                            <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/7725981">
+                            <b> Segment 2D and 3D Filaments by Learning Structured and Contextual Features</b></a>
+                            <br> Lin Gu, Xiaowei Zhang, <b>He Zhao</b>, Huiqi Li, Li Cheng.
+                            <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2017.</i><br>
+                            [<a rel="nofollow" href="./papers/2020before/[TMI17] Segment 2D and 3D Filaments by Learning Structured and Contextual Features.pdf" target="_blank">PDF</a>]
+                            <!-- [<a href="">Code</a>] -->
+                            <!-- [<a href="">Project</a>] -->
+                        </div>
+                    </div>
+
+             
+                </div>
+
+
+                <!-- Full list -->
+                <div class="papers-by-date">
+                    <!--                     
+                    <details name="2024" open>
+                        <summary><h3 class="paper-year">2024 (4)</h3></summary>
+
+
+                    </details> 
+                    -->
+                    <details name="2026" open>
+                        <summary><h3 class="paper-year">2026</h3></summary>
+
+                        <div name="MICCAI26" class="publication media">
+                            <img src="./pics_paper/MICCAI26_ENIGMA.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-032-38172-9_32" target="_blank">
+                                <b> Interpretable Longitudinal Disease Forecasting with Graph-Based Multimodal Encoding and Population-Aware Language Generation </b></a>
+                                <br> Yuheng Fan, Hongyi Qin, Jianyang Xie, Zhengju Chen, Yimin Luo, Uazman Alam, Gregory Y. H. Lip, Li Cheng, Yalin Zheng, <b>He Zhao*</b>
+                                <br><i> Medical Image Computing and Computer Assisted Intervention (<b>MICCAI</b>), 2026. </i><br>
+                                [<a rel="nofollow" href="[MICCAI26] Interpretable Longitudinal Disease Forecasting with Graph-Based Multimodal Encoding and Population-Aware Language Generation.pdf" target="_blank">PDF</a>]
+                                [<a href="https://github.com/yhf42/ENIGMA" target="_blank">Code</a>]
+                            </div>
+                        </div>
+
+                        <div name="TMI26-2" class="publication media">
+                            <img src="./pics_paper/TMI26_diffGeo.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/11598822" target="_blank">
+                                <b> DiffGeo-AOR: Diffusion-Optimized Medical Grading via Geometric Priors enhanced Autoregressive Ordinal Regression </b></a>
+                                <br> Qinkai Yu, <b>He Zhao</b>, Yanyu Xu, Meng Wang, Yitian Zhao, Huazhu Fu, Xujiong Ye, Aline Villavicencio, Gregory Y. H. Lip, Yalin Zheng, Yanda Meng
+                                <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2026. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[TMI26] DiffGeo-AOR_Diffusion-Optimized Medical Grading via Geometric Priors enhanced Autoregressive Ordinal Regression.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="_blank">Code</a>] -->
+                                <!-- [<a href="" target="_blank">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="TMI26" class="publication media">
+                            <img src="./pics_paper/TMI26_bankCasual.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/11540213/" target="_blank">
+                                <b> Beyond Correlation: Causal Intervention for Multi-Label Medical Image Diagnosis </b></a>
+                                <br> Jianyang Xie, Yitian Zhao, Xiuju Chen, Yanda Meng, <b>He Zhao</b>, Uazman Alam, Xiaoxin Li, Yalin Zheng
+                                <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2026. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[TMI26] Beyond Correlation_Causal Intervention for Multi-Label Medical Image Diagnosis.pdf" target="_blank">PDF</a>]
+                                [<a href="https://github.com/davelailai/BankCausal" target="_blank">Code</a>]
+                                <!-- [<a href="" target="_blank">Code</a>] -->
+                                <!-- [<a href="" target="_blank">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI26-2" class="publication media">
+                            <img src="./pics_paper/ISBI26_SPdetect.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/11515627" target="_blank">
+                                <b> Structure-Augmented Standard Plane Detection with Temporal Aggregation in Blind-Sweep Fetal Ultrasound </b></a>
+                                <br> Keli Niu, <b>He Zhao</b>, Qianhui Men
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2026. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[ISBI26] Structure-Augmented Standard Plane Detection with Temporal Aggregation in Blind-Sweep Fetal Ultrasound.pdf" target="_blank">PDF</a>]
+                                (<font color="red">Best Poster Award</font>)
+                                <!-- [<a href="" target="_blank">Code</a>] -->
+                                <!-- [<a href="" target="_blank">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI26" class="publication media">
+                            <img src="./pics_paper/ISBI26_segconnect.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/11515783" target="_blank">
+                                <b> Leveraging Persistence Image to Enhance Robustness and Performance in Curvilinear Structure Segmentation </b></a>
+                                <br> Zhuangzhi Gao, Feixiang Zhou, <b>He Zhao</b>, Xiuju Chen, Xiaoxin Li, Qinkai Yu, Yitian Zhao, Alena Shantsila, Gregory Y. H. Lip, Eduard Shantsila, Yalin Zheng
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2026. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[ISBI26] Leveraging Persistence Image to Enhance Robustness and Performance in Curvilinear Structure Segmentation.pdf" target="_blank">PDF</a>]
+                                [<a href="https://github.com/NatsuGao7/TopoUnet" target="_blank">Code</a>]
+                                <!-- [<a href="" target="_blank">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="NBE26" class="publication media">
+                            <img src="./pics_paper/NBE26_sonomate.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://https://www.nature.com/articles/s41551-025-01578-3" target="_blank">
+                                <b> A Visually Grounded Language Model for Fetal Ultrasound Understanding </b></a>
+                                <br> Xiaoqing Guo, Mohammad Alsharid, <b>He Zhao</b>, Yipei Wang, Jayne Lander, Aris T. Papageorghiou, J. Alison Noble 
+                                <br><i> Nature Biomedical Engineering, 2026. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[NBE26] A Visually Grounded Language Model for Fetal Ultrasound Understanding.pdf" target="_blank">PDF</a>]
+                                [<a href="https://github.com/Guo-Xiaoqing/sonomate" target="_blank">Code</a>]
+                                <!-- [<a href="" target="">Project</a>] -->                                
+                            </div>
+                        </div> 
+
+
+
+                        <div name="AAAI26" class="publication media">
+                            <img src="./pics_paper/AAAI26_trace.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ojs.aaai.org/index.php/AAAI/article/view/37712" target="_blank">
+                                <b> TraceTrans: Translation and Spatial Tracing for Surgical Prediction </b></a>
+                                <br> Xiyu Luo, Haodong Li, Xinxing Cheng, <b>He Zhao</b>, Yang Hu, Xuan Song, Tianyang Zhang 
+                                <br><i> AAAI Conference on Artificial Intelligence (<b>AAAI</b>), 2026. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[AAAI26] TraceTrans_Translation and Spatial Tracing for Surgical Prediction.pdf" target="_blank">PDF</a>]
+                                [<a href="https://github.com/xyluoxy/TraceTrans" target="_blank">Code</a>]
+                                <!-- [<a href="" target="">Project</a>] -->                                
+                            </div>
+                        </div> 
+
+
+
+
+                    </details> 
+                    <details name="2025" open>
+                        <summary><h3 class="paper-year">2025 (9)</h3></summary>
+
+                        <div name="TAI25" class="publication media">
+                            <img src="./pics_paper/TAI25_plasticine.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/11311692" target="_blank">
+                                <b> Plasticine: A Traceable Diffusion Model for Medical Image Translation </b></a>
+                                <br> Tianyang Zhang, Xinxing Cheng, Jun Cheng, Shaoming Zheng, <b>He Zhao</b>, Huazhu Fu, Alejandro F. Frangi, Jiang Liu, Jinming Duan.
+                                <br><i> IEEE Transactions on Artificial Intelligence (<b>TAI</b>), 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[TAI25] Plasticine_A Traceable Diffusion Model for Medical Image Translation.pdf" target="_blank">PDF</a>]
+                                [<a href="https://Plasticine001.github.io" target="_blank">Code</a>]
+                            </div>
+                        </div> 
+
+                        <div name="MICCAI25-2" class="publication media">
+                            <img src="./pics_paper/MICCAI25_tHPM.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-032-04927-8_59" target="_blank">
+                                <b> tHPM-LDM: Integrating Individual Historical Record with Population Memory in Latent Diffusion-based Glaucoma Forecasting </b></a>
+                                <br> Yuheng Fan, Jianyang Xie, Yimin Luo, Yanda Meng, Savita Madhusudhan, Gregory Lip, Li Cheng, Yalin Zheng, <b>He Zhao*</b>
+                                <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[MICCAI25] tHPM-LDM_Integrating Individual Historical Record with Population Memory in Latent Diffusion-based Glaucoma Forecasting.pdf" target="_blank">PDF</a>]
+                                [<a href="https://github.com/yhf42/tHPM-LDM" target="_blank">Code</a>]
+                                [<a href="./projects/poster/MICCAI25-1410.pdf" target="_blank">Poster</a>]
+                                <!-- [<a href="" target="">Project</a>] -->
+                                (<font color="red">Spotlight</font>)
+                            </div>
+                        </div> 
+
+                        <div name="MICCAI25-1" class="publication media">
+                            <img src="./pics_paper/MICCAI25_GLCP.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-032-05325-1_23" target="_blank">
+                                <b> GLCP: Global-to-Local Connectivity Preservation for Tubular Structure Segmentation </b></a>
+                                <br> Feixiang Zhou, Zhuangzhi Gao, <b>He Zhao</b>, Jianyang Xie, Yanda Meng, Yitian Zhao, Gregory Lip, Yalin Zheng.
+                                <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[MICCAI25] GLCP_Global-to-Local Connectivity Preservation for Tubular Structure Segmentation.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                                (<font color="red">Oral</font>)
+                            </div>
+                        </div>               
+
+                        <div name="ASC25" class="publication media">
+                            <img src="./pics_paper/ASC25_imageForecast.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1568494625013754" target="_blank">
+                                <b> A Spatiotemporal Model for Future Fundus Image Prediction with Irregularly Sampled Sequential Data</b></a>
+                                <br> Mengxuan Li, Weihang Zhang, <b>He Zhao*</b>, Jie Xu, Huiqi Li.
+                                <br><i> Applied Soft Computing, 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ASC25] A Spatiotemporal Model for Future Fundus Image Prediction with Irregularly Sampled Sequential Data.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="MedIA25-2" class="publication media">
+                            <img src="./pics_paper/MedIA25_scanAHead.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1361841525001616" target="_blank">
+                                <b> ScanAhead: Simplifying standard plane acquisition of fetal head ultrasound </b></a>
+                                <br> Qianhui Men, <b>He Zhao</b>, Lior Drukker, Aris Papageorghiou, Alison Noble.
+                                <br><i> Medical Image Analysis (<b>MedIA</b>), 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[MedIA25] ScanAhead_Simplifying standard plane acquisition of fetal head ultrasound.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>   
+                        
+                        <div name="MedIA25" class="publication media">
+                            <img src="./pics_paper/MedIA25_tierLOC.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1361841525001586" target="_blank">
+                                <b> TIER-LOC: Visual Query-based Video Clip Localization in fetal ultrasound videos with a multi-tier transformer </b></a>
+                                <br> Divyanshu Mishra, Pramit Saha, <b>He Zhao</b>, Netzahualcoyotl Hernandez-Cruz, Olga Patey, Aris Papageorghiou, Alison Noble.
+                                <br><i> Medical Image Analysis (<b>MedIA</b>), 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[MedIA25] TIER-LOC_Visual Query-based Video Clip Localization in fetal ultrasound videos with a multi-tier transformer.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>   
+
+                        <div name="KBS25" class="publication media">
+                            <img src="./pics_paper/KBS25_dustEnhance.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S0950705125011839" target="_blank">
+                                <b> Two-stage Sand-dust Image Enhancement Method Based on Concentration Scaling and Domain Adaptation </b></a>
+                                <br> Yuting Yu, Zhidong Yang, Ruiheng Zhang, Bosheng Ding, Lixin Xu, <b>He Zhao</b>.
+                                <br><i> Knowledge-Based Systems, 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[KBS25] Two-stage Sand-dust Image Enhancement Method Based on Concentration Scaling and Domain Adaptation.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>   
+
+                        <div name="AAAI25" class="publication media">
+                            <img src="./pics_paper/AAAI25_mcat.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1361841525001586" target="_blank">
+                                <b> MCAT: Visual Query-Based Localization of Standard Anatomical Clips in Fetal Ultrasound Videos Using Multi-Tier Class-Aware Token Transformer </b></a>
+                                <br> Divyanshu Mishra, Pramit Saha, <b>He Zhao</b>, Netzahualcoyotl Hernandez-Cruz, Olga Patey, Aris Papageorghiou, Alison Noble.
+                                <br><i> AAAI Conference on Artificial Intelligence (<b>AAAI</b>), 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[AAAI25] MCAT_Visual Query-Based Localization of Standard Anatomical Clips in Fetal Ultrasound Videos Using Multi-Tier Class-Aware Token Transformer.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>   
+
+                        <div name="CVPR25" class="publication media">
+                            <img src="./pics_paper/CVPR25_graphAction.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://openaccess.thecvf.com/content/CVPR2025/html/Xie_Are_Spatial-Temporal_Graph_Convolution_Networks_for_Human_Action_Recognition_Over-Parameterized_CVPR_2025_paper.html" target="_blank">
+                                <b> Are Spatial-Temporal Graph Convolution Networks for Human Action Recognition Over-Parameterized?</b></a>
+                                <br> Jianyang Xie, Yitian Zhao, Yanda Meng, <b>He Zhao</b>, Anh Nguyen, Yalin Zheng.
+                                <br><i> Computer Vision and Pattern Recognition Conference (<b>CVPR</b>), 2025. </i><br>
+                                [<a rel="nofollow" href="./papers/2025after/[CVPR25] Are Spatial-Temporal Graph Convolution Networks for Human Action Recognition Over-Parameterized.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>   
+
+
+                    </details>
+
+                    <details name="2024" open>
+                        <summary><h3 class="paper-year">2024 (9)</h3></summary>
+                        
+                        <div name="MICCAI24-1" class="publication media">
+                            <img src="./pics_paper/MICCAI24_VCL.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-72083-3_69" target="_blank">
+                                <b> STAN-LOC: Visual Query-Based Video Clip Localization for Fetal Ultrasound Sweep Videos </b></a>
+                                <br> Divyanshu Mishra, Pramit Saha, <b>He Zhao</b>, Olga Patey, Aris Papageorghiou, Alison Noble.
+                                <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[MICCAI24] STAN-LOC_Visual Query-based Video Clip Localization for Fetal Ultrasound Sweep Videos.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>   
+
+                        <div name="MICCAI24-2" class="publication media">
+                            <img src="./pics_paper/MICCAI24_multidisease.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-72378-0_69" target="_blank">
+                                <b> Multi-disease Detection in Retinal Images Guided by Disease Causal Estimation </b></a>
+                                <br> Jianyang Xie, Xiuju Chen, Yitian Zhao, Yanda Meng, <b>He Zhao</b>, Anh Nguyen, Xiaoxin Li, Yalin Zheng.
+                                <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[MICCAI24] Multi-disease Detection in Retinal Images Guided by Disease Causal Estimation.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="MICCAI24-3" class="publication media">
+                            <img src="./pics_paper/MICCAI24_clipdr.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-72378-0_62" target="_blank">
+                                <b> CLIP-DR: Textual Knowledge-Guided Diabetic Retinopathy Grading with Ranking-Aware Prompting </b></a>
+                                <br> Qinkai Yu, Jianyang Xie, Anh Nguyen, <b>He Zhao</b>, Jiong Zhang, Huazhu Fu, Yitian Zhao, Yalin Zheng, Yanda Meng.
+                                <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[MICCAI24] CLIP-DR_Textual Knowledge-Guided Diabetic Retinopathy Grading with Ranking-aware Prompting.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="OMIA24" class="publication media">
+                            <img src="./pics_paper/OMIA24_cvdgrading.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-73119-8_8" target="_blank">
+                                <b> Coral-CVDs: A Consistent Ordinal Regression Model for Cardiovascular Diseases Grading </b></a>
+                                <br> Zhuangzhi Gao, <b>He Zhao</b>, Zhongli Wu, Yuankai Wang, Gregory Lip, Alena Shantsila, Eduard Shantsila, Yalin Zheng.
+                                <br><i> MICCAI workshop on Ophthalmic Medical Image Analysis (<b>OMIA</b>), 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[OMIA24] Coral-CVDs_A Consistent Ordinal Regression Model for Cardiovascular Diseases Grading.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="TMM24" class="publication media">
+                            <img src="./pics_paper/TMM24_objectdetection.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/document/10814716" target="_blank">
+                                <b> FasterSal: Robust and Real-time Single-Stream Architecture for RGB-D Salient Object Detection </b></a>
+                                <br> Jin Zhang, Ruiheng Zhang, Lixin Xu, Xiankai Lu, Yushu Yu, Min Xu, <b>He Zhao</b>.
+                                <br><i> IEEE Transactions on Multimedia (<b>TMM</b>), 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[TMM24] FasterSal_Robust and Real-time Single-Stream Architecture for RGB-D Salient Object Detection.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>                        
+
+                        <div name="UMB24" class="publication media">
+                            <img src="./pics_paper/UMB24_autoworkflow.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S0301562924000322" target="_blank">
+                                <b> Automating the Human Action of First-Trimester Biometry Measurement from Real-World Freehand Ultrasound </b></a>
+                                <br> Robail Yasrab, <b>He Zhao</b>, Zeyu Fu, Lior Drukker, Aris Papageorghiou, Alison Noble.
+                                <br><i> Ultrasound in Medicine & Biology, 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[UMB24] Automating the Human Action of First-Trimester Biometry Measurement from Real-World Freehand Ultrasound.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ASC24" class="publication media">
+                            <img src="./pics_paper/ASC24_ppaforecast.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/abs/pii/S1568494624002059" target="_blank">
+                                <b> A Spatiotemporal Convolution Recurrent Neural Network for Pixel-level Peripapillary Atrophy Prediction Using Sequential Fundus Images </b></a>
+                                <br> Mengxuan Li, Weihang Zhang, <b>He Zhao</b>, Yubin Xu, Jie Xu, Huiqi Li.
+                                <br><i> Applied Soft Computing, 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ASC24] A Spatiotemporal Convolution Recurrent Neural Network for Pixel-level Peripapillary Atrophy Prediction Using Sequential Fundus Images.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="TIP24" class="publication media">
+                            <img src="./pics_paper/TIP24_heteroae.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/10486200" target="_blank">
+                                <b> Anomaly Detection for Medical Images Using Heterogeneous Auto-Encoder </b></a>
+                                <br> Shuai Lu, Weihang Zhang, <b>He Zhao*</b>, Hanruo Liu, Ningli Wang, Huiqi Li.
+                                <br><i> IEEE Transactions on Image Processing (<b>TIP</b>), 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[TIP24] Anomaly Detection for Medical Images Using Heterogeneous Auto-Encoder.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="MBEC24" class="publication media">
+                            <img src="./pics_paper/MBEC24.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/article/10.1007/s11517-023-02937-5" target="_blank">
+                                <b> Adaptive Enhancement of Cataractous Retinal Images for Contrast Standardization </b></a>
+                                <br> Bingyu Yang, Lvchen Cao, <b>He Zhao</b>, Huiqi Li, Hanruo Liu, Ningli Wang.
+                                <br><i> Medical & Biological Engineering & Computing, 2024. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[MBEC24] Adaptive Enhancement of Cataractous Retinal Images for Contrast Standardization.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                    </details>
+
+                    <details name="2023" open>
+                        <summary><h3 class="paper-year">2023 (9)</h3></summary>
+
+                        <div name="MedIA23" class="publication media">
+                            <img src="./pics_paper/MedIA23_memvqa.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1361841523002372" target="_blank">
+                                <b> Memory-based Unsupervised Video Clinical Quality Assessment with Multi-modality Data in Fetal Ultrasound </b></a>
+                                <br> <b>He Zhao*</b>, Qingqing Zheng, Clare Teng, Robail Yasrab, Lior Drukker, Aris Papageorghiou, Alison Noble.
+                                <br><i> Medical Image Analysis (<b>MedIA</b>), 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[MedIA23] Memory-based Unsupervised Video Clinical Quality Assessment with Multi-modality Data in Fetal Ultrasound.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="CBM23" class="publication media">
+                            <img src="./pics_paper/CBM23_ppaseg.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S0010482523009290" target="_blank">
+                                <b> Semi-supervised Peripapillary Atrophy Segmentation with Shape Constraint </b></a>
+                                <br> Mengxuan Li, Weihang Zhang, Ruixiao Yang, Jie Xu, <b>He Zhao*</b>, Huiqi Li.
+                                <br><i> Computers in Biology and Medicine, 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[CBM23] Semi-supervised Peripapillary Atrophy Segmentation with Shape Constraint.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="MICCAI23" class="publication media">
+                            <img src="./pics_paper/MICCAI23_ood.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-43907-0_21" target="_blank">
+                                <b> Dual Conditioned Diffusion Models for Out-of-Distribution Detection: Application to Fetal Ultrasound Videos </b></a>
+                                <br> Divyanshu Mishra, <b>He Zhao</b>, Pramit Saha, Aris Papageorghiou, Alison Noble.
+                                <br><i> Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[MICCAI23] Dual Conditioned Diffusion Models for Out-of-Distribution Detection_Application to Fetal Ultrasound Videos.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ASMUS23" class="publication media">
+                            <img src="./pics_paper/ASMUS23_vos.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-44521-7_1" target="_blank">
+                                <b> Ultrasound Video Segmentation with Adaptive Temporal Memory </b></a>
+                                <br> <b>He Zhao</b>, Qianhui Men, Alexander Gleed, Aris Papageorghiou, Alison Noble.
+                                <br><i> International Workshop on Advances in Simplifying Medical Ultrasound (<b>ASMUS</b>), 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ASMUS23] Ultrasound Video Segmentation with Adaptive Temporal Memory.pdf" target="_blank">PDF</a>]
+                                [<a href="./projects/ASMUS23/Ultrasound Video Segmentation with Adaptive Temporal Memory.mp4" target="_blank">Slides</a>]
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="NeurComp23" class="publication media">
+                            <img src="./pics_paper/NeurComp23_pkrt.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S0925231223002953" target="_blank">
+                                <b> PKRT-Net: Prior Knowledge-based Relation Transformer Network for Optic Cup and Disc Segmentation </b></a>
+                                <br> Shuai Lu, <b>He Zhao</b>, Hanruo Liu, Huiqi Li, Ningli Wang.
+                                <br><i> Neurocomputing, 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[NeurComp23] PKRT-Net Prior Knowledge-based Relation Transformer Network for Optic Cup and Disc Segmentation.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI23-1" class="publication media">
+                            <img src="./pics_paper/ISBI23-1.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/10230422" target="_blank">
+                                <b> Automated Description and Workflow Analysis of Fetal Echocardiography in First-Trimester Ultrasound Video Scans </b></a>
+                                <br> Robail Yasrab, Mohammad Alsharid, Md Mostafa Kamal Sarker, <b>He Zhao</b>, Aris Papageorghiou, Alison Noble.
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ISBI23] Automated Description and Workflow Analysis of Fetal Echocardiography in First-Trimester Ultrasound Video Scans.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI23-2" class="publication media">
+                            <img src="./pics_paper/ISBI23-2.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/10230542" target="_blank">
+                                <b> Towards Standard Plane Prediction of Fetal Head Ultrasound with Domain Adaption </b></a>
+                                <br> Qianhui Men, <b>He Zhao</b>, Lior Drukker, Aris Papageorghiou, Alison Noble.
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ISBI23] Towards Standard Plane Prediction of Fetal Head Ultrasound with Domain Adaption.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="CBM23" class="publication media">
+                            <img src="./pics_paper/CBM23_myograding.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S0010482523000215" target="_blank">
+                                <b> A Deep Network Using Coarse Clinical Prior for Myopic Maculopathy Grading </b></a>
+                                <br> Yun Sun, Yu Li, Fengju Zhang, <b>He Zhao*</b>, Hanruo Liu, Ningli Wang, Huiqi Li.
+                                <br><i> Computers in Biology and Medicine, 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[CBM23] A Deep Network Using Coarse Clinical Prior for Myopic Maculopathy Grading.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="PR23" class="publication media">
+                            <img src="./pics_paper/PR23_enhancement.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S0031320322004484" target="_blank">
+                                <b> Retinal Image Enhancement with Artifact Reduction and Structure Retention </b></a>
+                                <br> Bingyu Yang, <b>He Zhao*</b>, Lvchen Cao, Hanruo Liu, Ningli Wang, Huiqi Li.
+                                <br><i> Pattern Recognition, 2023. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[PR23] Retinal Image Enhancement with Artifact Reduction and Structure Retention.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                    </details>
+
+                    <details name="2022" open>
+                        <summary><h3 class="paper-year">2022 (7)</h3></summary>
+                        
+                        <div name="TMI22" class="publication media">
+                            <img src="./pics_paper/TMI22_workflow.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/9968267" target="_blank">
+                                <b> A Machine Learning Method for Automated Description and Workflow Analysis of First Trimester Ultrasound Scans </b></a>
+                                <br> Robail Yasrab, Zeyu Fu, <b>He Zhao</b>, Lok Hin Lee, Harshita Sharma, Lior Drukker, Aris T Papageorgiou, Alison Noble.
+                                <br><i> IEEE Transactions on Medical Imaging, 2022. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[TMI22] A Machine Learning Method for Automated Description and Workflow Analysis of First Trimester Ultrasound Scans.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="MICCAI22" class="publication media">
+                            <img src="./pics_paper/MICCAI22_fetalvqa.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-031-16440-8_22" target="_blank">
+                                <b> Towards Unsupervised Ultrasound Video Clinical Quality Assessment with Multi-modality data </b></a>
+                                <br> <b>He Zhao*</b>, Qingqing Zheng, Clare Teng, Robail Yasrab, Lior Drukker, Aris Papageorghiou, Alison Noble.
+                                <br><i> Medical Image Computing and Computer-Assisted Intervention(<b>MICCAI</b>), 2022. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[MICCAI22] Towards Unsupervised Ultrasound Video Clinical Quality Assessment with Multi-modality data.pdf" target="_blank">PDF</a>]
+                                [<a href="./projects/poster/MICCAI22-313.pdf" target="_blank">Poster</a>]
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI22-1" class="publication media">
+                            <img src="./pics_paper/ISBI22-1.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/9761435" target="_blank">
+                                <b> MSRT: Multi-scale Spatial Regularization Transformer for Multi-label Classification in Calcaneus Radiograph </b></a>
+                                <br> Yuxuan Mu, <b>He Zhao</b>, Jia Guo, Huiqi Li.
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2022. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ISBI22] MSRT: Multi-scale Spatial Regularization Transformer for Multi-label Classification in Calcaneus Radiograph.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI22-2" class="publication media">
+                            <img src="./pics_paper/ISBI22-2.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/9761400" target="_blank">
+                                <b> End-to-end First Trimester Fetal Ultrasound Video Automated CRL and NT Segmentation </b></a>
+                                <br> Robail Yasrab, Zeyu Fu, Lior Drukker, Lok Hin Lee, <b>He Zhao</b>, Aris T Papageorghiou, J Alison Noble.
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2022. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ISBI22] End-to-end First Trimester Fetal Ultrasound Video Automated CRL and NT Segmentation.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI22-3" class="publication media">
+                            <img src="./pics_paper/ISBI22-3.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/9761585" target="_blank">
+                                <b> First Trimester Video Saliency Prediction Using Clstmu-Net with Stochastic Augmentation </b></a>
+                                <br> Elizaveta Savochkina, Lok Hin Lee, <b>He Zhao</b>, Lior Drukker, Aris T Papageorghiou, J Alison Noble.
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2022. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ISBI22] First Trimester Video Saliency Prediction Using Clstmu-Net with Stochastic Augmentation.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI22-4" class="publication media">
+                            <img src="./pics_paper/ISBI22-4.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/9761676" target="_blank">
+                                <b> AMD Classification Based on Adversarial Domain Adaptation with Center Loss </b></a>
+                                <br> Shengzhu Yang, Xi Zhang, <b>He Zhao</b>, Huiqi Li, Hanruo Liu, Ningli Wang.
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2022. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ISBI22] AMD Classification Based on Adversarial Domain Adaptation with Center Loss.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="ISBI22-5" class="publication media">
+                            <img src="./pics_paper/ISBI22-5.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/9761687" target="_blank">
+                                <b> Peripapillary Atrophy Segmentation Based on ASM Loss </b></a>
+                                <br> Mengxuan Li, <b>He Zhao</b>, Jie Xu, Huiqi Li.
+                                <br><i> IEEE International Symposium on Biomedical Imaging (<b>ISBI</b>), 2022. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[ISBI22] Peripapillary Atrophy Segmentation Based on ASM Loss.pdf" target="_blank">PDF</a>]
+                                
+                            </div>
+                        </div>
+                    
+                    </details>
+
+                    <details name="2021" open>
+                        <summary><h3 class="paper-year">2021 (2)</h3></summary>
+
+                        <div name="TMI21" class="publication media">
+                            <img src="./pics_paper/TMI21_salad.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/document/9469869" target="_blank">
+                                <b> Anomaly Detection for Medical Images Using Self-Supervised and Translation-Consistent Features </b></a>
+                                <br> <b>He Zhao</b>, Yuexiang Li, Nanjun He, Kai Ma, Leyuan Fang, Huiqi Li, Yefeng Zheng.
+                                <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2021. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[TMI21] Anomaly Detection for Medical Images using Self-supervised and Translation-consistent Features.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="OMIA21" class="publication media">
+                            <img src="./pics_paper/OMIA21_ppaseg.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-030-87000-3_11" target="_blank">
+                                <b> Peripapillary Atrophy Segmentation with Boundary Guidance </b></a>
+                                <br> Mengxuan Li, <b>He Zhao</b>, Jie Xu, Huiqi Li.
+                                <br><i> MICCAI workshop on Ophthalmic Medical Image Analysis (<b>OMIA</b>), 2021. </i><br>
+                                [<a rel="nofollow" href="./papers/2020after/[OMIA21] Peripapillary atrophy segmentation with boundary guidance.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                    </details>
+
+                    <details name="2020_and_before" open>
+                        <summary><h3 class="paper-year">2020 and before (7)</h3></summary>
+
+                        <div name="TNNLS20" class="publication media">
+                            <img src="./pics_paper/TNNLS20_da.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/document/9154600" target="_blank">
+                                <b> Deep Representation-Based Domain Adaptation for Nonstationary EEG Classification</b></a>
+                                <br> <b>He Zhao</b>, Qingqing Zheng, Kai Ma, Huiqi Li, Yefeng Zheng.
+                                <br><i> IEEE Transactions on Neural Networks and Learning Systems (<b>TNNLS</b>), 2020. </i><br>
+                                [<a rel="nofollow" href="./papers/2020before/[TNNLS20] Deep Representation-Based Domain Adaptation for Nonstationary EEG Classification.pdf">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                                
+                            </div>
+                        </div>
+
+                        <div name="PR20" class="publication media">
+                            <img src="./pics_paper/PR20_matseg.png" class="papericon">
+                            <div class="media-body ">                            
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/abs/pii/S0031320319303693" target="_blank">
+                                <b> Improving retinal vessel segmentation with joint local loss by matting.</b></a>
+                                <br> <b>He Zhao</b>, Huiqi Li, Li Cheng.
+                                <br><i> Pattern Recognition (<b>PR</b>), 2020.</i><br>
+                                [<a rel="nofollow" href="./papers/2020before/[PR20] Improving retinal vessel segmentation with joint local loss by matting.pdf">PDF</a>]
+                                <!-- [Code]
+                                [Project] -->
+                            </div>
+                        </div>
+
+                        <div name="CMPB20" class="publication media">
+                            <img src="./pics_paper/CMPB20_junc.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/abs/pii/S016926071930940X" target="_blank">
+                                <b> Retinal Vascular Junction Detection and Classification via Deep Neural Networks</b></a>
+                                <br> <b>He Zhao</b>, Yun Sun, Huiqi Li.
+                                <br><i> Computer Methods and Programs in Biomedicine (<b>CMPB</b>), 2020. </i><br>
+                                [<a rel="nofollow" href="./papers/2020before/[CMBP20] Retinal vascular junction detection and classification via deep neural networks.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="" target="">Code</a>] -->
+                                <!-- [<a href="" target="">Project</a>] -->
+                            </div>
+                        </div>
+
+                        <div name="MICCAI19" class="publication media">
+                            <img src="./pics_paper/MICCAI19_egan.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://link.springer.com/chapter/10.1007/978-3-030-32239-7_9" target="_blank">
+                                <b> Data-Driven Enhancement of Blurry Retinal Images via Generative Adversarial Networks</b></a>
+                                <br> <b>He Zhao</b>, Bingyu Yang, Lvchen Cao, Huiqi Li.
+                                <br><i> Medical Image Computing and Computer Assisted Intervention (<b>MICCAI</b>), 2019.</i><br>
+                                [<a rel="nofollow" href="./papers/2020before/[MICCAI19] Data-Driven Enhancement of Blurry Retinal Images via Generative Adversarial Networks.pdf" target="_blank">PDF</a>]
+                                [<a rel="nofollow" href="./projects/poster/MICCAI19.pdf" target="_blank">Poster</a>]
+                                <!-- [<a href="">Code</a>] -->
+                                <!-- [<a href="">Project</a>]    -->
+                            </div>
+                        </div>
+
+                        <div name="TMI19" class="publication media">
+                            <img src="./pics_paper/TMI19_rsgan.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/document/8418758" target="_blank">
+                                <b> Supervised Segmentation of Un-AnnotatedRetinal Fundus Images by Synthesis</b></a>
+                                <br> <b>He Zhao</b>, Huiqi Li, Sebastian Maurer-Stroh, Yuhong Guo, Qiuju Deng, Li Cheng.
+                                <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2019.</i><br>
+                                [<a rel="nofollow" href="./papers/2020before/[TMI19] Supervised Segmentation of Un-AnnotatedRetinal Fundus Images by Synthesis.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="">Code</a>] -->
+                                [<a href="./projects/TMI19/index.html" target="_blank">Project</a>]
+                            </div>
+                        </div>
+
+                        <div name="MedIA18" class="publication media paperhi">
+                            <img src="./pics_paper/MedIA18_sgan.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/S1361841518304596" target="_blank">
+                                <b> Synthesizing Retinal and Neuronal Images with Generative Adversarial Nets</b></a>
+                                <br> <b>He Zhao</b>, Huiqi Li, Sebastian Maurer-Stroh, Li Cheng.
+                                <br><i> Medical Image Analysis (<b>MedIA</b>), 2018.</i><br>
+                                [<a rel="nofollow" href="./papers/2020before/[MedIA18] Synthesizing retinal and neuronal images with generative adversarial nets.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="">Code</a>] -->
+                                [<a href="./projects/MIA18/index.html" target="_blank">Project</a>]
+                            </div>
+                        </div>
+
+                        <div name="TMI17" class="publication media paperhi">
+                            <img src="./pics_paper/TMI17_gbrt.png" class="papericon">
+                            <div class="media-body ">
+                                <a class="paper-title" href="https://ieeexplore.ieee.org/abstract/document/7725981">
+                                <b> Segment 2D and 3D Filaments by Learning Structured and Contextual Features</b></a>
+                                <br> Lin Gu, Xiaowei Zhang, <b>He Zhao</b>, Huiqi Li, Li Cheng.
+                                <br><i> IEEE Transactions on Medical Imaging (<b>TMI</b>), 2017.</i><br>
+                                [<a rel="nofollow" href="./papers/2020before/[TMI17] Segment 2D and 3D Filaments by Learning Structured and Contextual Features.pdf" target="_blank">PDF</a>]
+                                <!-- [<a href="">Code</a>] -->
+                                <!-- [<a href="">Project</a>] -->
+                            </div>
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <!-- Book & chapters -->
+                <div class="book-chapters">
+                    <br>
+                    <div class="publication media chapter">
+                        <img src="./pics_paper/BISS22_C14.jpg" class="bookicon">
+                        <div class="media-body"> 
+                            <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/B9780128243497000219" target="_blank">
+                            <b> Chapter 14: Data augmentation for medical image analysis</b></a>
+                            <br> <b>He Zhao</b>, Huiqi Li, Li Cheng.
+                            <br><i> Biomedical Image Synthesis and Simulation, edited by Ninon Burgos, David Svoboda, 2022.</i><br>
+                            [<a rel="nofollow" href="./papers/bookchapters/[BISS22_C14] Data Augmentation for Medical Image Analysis.pdf" target="_blank">PDF</a>]
+                        </div>                        
+                    </div>
+                    
+                    <div class="publication media chapter">
+                        <img src="./pics_paper/CRIA19_C6_.jpg" class="bookicon">
+                        <div class="media-body"> 
+                            <a class="paper-title" href="https://www.sciencedirect.com/science/article/pii/B978008102816200006X" target="_blank">
+                            <b> Chapter 6: Vasculature Analysis: Segmentation, Tracing, and Beyond</b></a>
+                            <br>Li Cheng, Xingzheng Lyu, <b>He Zhao</b>, Huazhu Fu, Huiqi Li.
+                            <br><i> Computational Retinal Image Analysis, edited by Emanuele Trucco, Tom MacGillivray, Yanwu Xu, 2019.</i><br>
+                            [<a rel="nofollow" href="./papers/bookchapters/[CRIA19_C6] Retinal vascular analysis Segmentation tracing and beyond.pdf" target="_blank">PDF</a>]
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!--
+            <details name="award" open>
+                <summary><h2 id='award'>Selected Awards</h2></summary>
+
+                <div>
+                    <ul>
+                        <li>Beijing Outstanding Graduate Award 2020</li>
+                        <li>Outstanding Ph.D. Thesis Award at Beijing Institute of Technology 2020</li>
+                        <li>Honoured Graduate Award at Beijing Institute of Technology 2020</li>
+                        <li>Chinese National Scholarship 2019</li>
+                        <li>Honoured Graduate Award at Beijing Institute of Technology 2014</li> 
+                    </ul>
+                </div>
+            </details>
+            -->
+
+
+
+            <!--             
+            <details name="talk" open>
+                <summary><h2 id='talk'> Selected Talks</h2></summary>
+                <div>
+                    <ul>     
+                                          	
+                        <li><b>Retinal Vascular Structure Analysis and Synthesis </b></li>
+                        at Beijing Institute of Technology, Beijing, China, December 2019.
+
+                        <li><b>Human-level Control Through Deep Reinforcement Learning </b></li>
+                        at A*Star Institute of Bioinformatics, Singapore, July 2016.
+
+
+                    </ul>
+                </div>
+            </details>
+             -->
+           
+
+
+            <details name="teaching" open>
+                <summary><h2 id="teaching"> Teaching </h2></summary>
+                <div>
+                    <b> 2024-2026 (Eye and Vision Science @ University of Liverpool) </b>
+                    <ul>
+                        <li> LIFE363: Research Projects on Biosciences </li>
+                        <li> BIOS105: Communication and Study Skills for Life Sciences </li>
+                        <li> BIOS205: Academic and Professional Skills for Life Sciences </li>
+                        <li> LCMS703: Cells, Tissues, Clinic </li>
+
+
+                    </ul>
+
+                    <b> 2021-2023 (Engineering Science @ University of Oxford) </b>
+                    <ul>
+                        <li> Biomedical Image Analysis, Demonstrator, Trinity Term 2022 & 2023 </li>
+                        <li> 4th Year Undergraduate Project</li>
+                    </ul>
+
+                    <b> 2014-2020 (School of Information @ BIT) </b>
+                    <ul>
+                        <li> Medical Image Analysis, Teaching Assistant, 2019</li>
+                        <li> Final Year Undergraduate Students, 2017 & 2018 (Outstanding award)</li>
+                    </ul>
+
+                </div>
+            </details>
+
+
+
+            <details name="service" open>
+                <summary><h2 id="service">Professional Services</h2></summary>
+                <div>
+
+                    <b>Program Committee</b>
+                    <ul>
+                        <li>MICCAI 2026 Area Chair</li>
+                        <li>BMVC 2026 Workshop Organizer</li>
+                    </ul>
+
+                    <b>Editorial Board: </b>
+                    <ul>
+                        <li>Guest Editor: Special Issue of Bioengineering</li>
+                    </ul>
+
+                    <b>Journal Reviews: </b>
+                    <ul>
+                        <li>IEEE Transactions on Biomedical Engineering (TBME) </li>
+                        <li>IEEE Transactions on Image Processing (TIP) </li>
+                        <li>IEEE Transactions on Neural Networks and Learning Systems (TNNLS) </li>
+                        <li>IEEE Transactions on Medical Imaging (TMI) </li>
+                        <li>IEEE Journal of Biomedical and Health Informatics (JBHI) </li>
+                        <li>Medical Image Analysis (MedIA) </li>
+                    </ul>
+                    <b>Conference Reviews: </b>
+                    <ul>
+                        <li>British Machine Vision Conference (BMVC), from 2023</li>
+                        <li>International Symposium on Biomedical Imaging (ISBI), 2023 </li>
+                        <li>AAAI Conference on Artificial Intelligence (AAAI), 2022</li>
+                        <li>MICCAI Workshop on Resource‑Efficient Medical Image Analysis (REMIA), 2022</li>     
+                        <li>Regular Reviewer of Ophthalmic Medical Image Analysis Workshop (OMIA) from 2021</li>               
+                        <li>Regular Reviewer of MICCAI from 2019</li>
+                    </ul>
+
+
+                </div>
+            </details>
+
+
+                
+            <details name="misc">
+                <summary><h2 id="more">Miscellany</h2></summary>
+                <ul>
+                    <li>I like watching anime, reading and playing computer games.</li>
+                    <!-- <li><em>游刃有余.</em></li> -->
+                    <li>Last update on Nov. 2026.</li>
+                    <!-- <li><script type="text/javascript" src="./css/timeupdate.js"></script></li> -->
+                    <!-- <li class="link-page" style="list-style: none"><span style="color:white">Useful Links</span></li> -->
+                </ul>
+                <details>
+                    <summary><h4 style="color:white"></summary>
+                <!-- <div style="height: 128px; width: 256px; align-content: center; "> -->
+                    <!-- <script type="text/javascript" src="//rf.revolvermaps.com/0/0/4.js?i=5ieynnf0vi4&amp;m=0&amp;h=128&amp;c=ffc000&amp;cr1=ff0000&amp;r=0" async="async"></script> -->
+                    <!-- <script type="text/javascript" src="//rf.revolvermaps.com/0/0/7.js?i=5ieynnf0vi4&amp;m=6&amp;c=ffc000&amp;cr1=ff0000&amp;sx=0&amp;ds=10" async="async"></script> -->
+                    <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=XxeF6937qEnZPWc4QcCTmP50NlGsjBbjtlsxElzSYTs&cl=ffffff&w=a"></script>
+                    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e8e96f006fce4e68abc36c49bd879d95"}'></script>
+                    <!-- <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=n&d=cxLz2wmMVGho1U7Na7VDqSwTb5E2gDPt8M7nU29HLnw&co=002147&ct=ffffff&cmo=3acc3a&cmn=ff5353'></script> -->
+                <!-- </div> -->
+                </details>
+                <br>
+                <br>
+            </details>
+            
+
+        </div>
+    </div>
+
+</body>
+
+</html>
